@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Login</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        h1 {
+            color: darkblue;
+            text-shadow: 2px 2px 4px gray;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+
+        <h1>Student Login</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="form.html">Registration Form</a>
+            <a href="login.html">Login</a>
+        </nav>
+
+    </header>
+
+    <div class="container">
+
+        <h2>Login to Your Account</h2>
+
+        <form>
+
+            <label for="username">Username:</label>
+            <input type="text"
+                   id="username"
+                   name="username"
+                   minlength="5"
+                   required>
+
+            <br><br>
+
+            <label for="password">Password:</label>
+            <input type="password"
+                   id="password"
+                   name="password"
+                   minlength="8"
+                   required>
+
+            <br><br>
+
+            <input type="checkbox"
+                   id="remember"
+                   name="remember">
+
+            <label for="remember">Remember me</label>
+
+            <br><br>
+
+            <button type="submit" style="background-color: lightblue;">
+                Login
+            </button>
+
+        </form>
+
+        <p>
+            Don't have an account?
+            <a href="form.html">Register Here</a>
+        </p>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,49 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f5f5f5;
+}
+
+header {
+    background-color: brown;
+    
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: yellow;
+    margin: 10px;
+    text-decoration: none;
+}
+
+.container {
+    background-color: white;
+    padding: 20px;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+}
+
+button[type="submit"]:hover {
+    background-color: green;
+    transition: 0.3s;
+}
+
+button[type="submit"] {
+    transition: 0.3s;
+}
+
+button[type="submit"]:hover {
+    background-color: green;
+}
+
